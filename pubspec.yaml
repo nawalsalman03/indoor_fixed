@@ -1,0 +1,28 @@
+name: indoor_navigator
+description: Indoor Navigation MVP for EE Building
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # WORKING PACKAGES:
+  mobile_scanner: ^3.5.7
+  camera: ^0.10.5+1
+  flutter_tts: ^3.8.4
+  animations: ^2.0.8
+  url_launcher: ^6.1.14
+  
+  # REMOVE: ar_flutter_plugin
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
